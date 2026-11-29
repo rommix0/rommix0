@@ -89,4 +89,15 @@ An analog-style drum machine inspired by the Boss DR-55 Dr. Rhythm, for Windows 
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+**[Def Box 110](https://github.com/rommix0/def-box-110)**<br>
+An analog-style drum machine inspired by the Boss DR-110 Dr. Rhythm Graphic.
+
+</td>
+<td width="50%" valign="top">
+
+</td>
+</tr>
 </table>
