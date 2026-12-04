@@ -7,7 +7,7 @@ along with creative tools for working with sound, speech, and video.
 💼 **Open to work** in audio DSP, reverse engineering, and emulation roles. The best way to reach me is by email at [abartman20@gmail.com](mailto:abartman20@gmail.com).
 Real roles are welcome: please include the company, the role, and why my work fits.
 
-🚫 **No spam.** Mass or templated recruiter outreach, service pitches, promo links, and vague "opportunities" are ignored and may be reported and blocked, wherever they're sent (email, issues, PRs, or any of my repositories). [Check this repo](https://github.com/rommix0/how-to-detect-job-offer-scams) for more information on what I look for when it comes to job offer scam emails.
+🚫 **No spam.** Mass or templated recruiter outreach, service pitches, promo links, and vague "opportunities" are ignored and may be reported and blocked, wherever they're sent (email, issues, PRs, or any of my repositories). [Check this repo](https://github.com/rommix0/how-to-detect-job-offer-scams) for more information on what I look for when it comes to job offer emails.
 
 ☕ **Like what I do?** You can support me and my work through [GitHub Sponsors](https://github.com/sponsors/rommix0) or [PayPal](https://paypal.me/abartman20).
 
