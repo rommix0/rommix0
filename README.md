@@ -1,6 +1,6 @@
 # Hi, I'm Anthony Bartman 👋
 
-You can also access and try some demos directly in your browser at rommix0.github.io
+You can also access and try some demos directly in your browser at [rommix0.github.io](https://rommix0.github.io/).
 
 Software developer focused on **reverse engineering** and creating **audio** and **video tools**.
 I build faithful emulations of vintage music synthesizers and drum machines,
