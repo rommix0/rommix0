@@ -100,6 +100,9 @@ An analog-style drum machine inspired by the Boss DR-110 Dr. Rhythm Graphic.
 </td>
 <td width="50%" valign="top">
 
+**[Deeko](https://github.com/rommix0/deeko)**<br>
+A faithful emulation of the highly sought after Eko ComputerRhythm drum machine from the early 70s.
+
 </td>
 </tr>
 </table>
