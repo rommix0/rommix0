@@ -1,10 +1,10 @@
 # Hi, I'm Anthony Bartman 👋
 
-You can also access and try some demos directly in your browser at [rommix0.github.io](https://rommix0.github.io/).
-
 Software developer focused on **reverse engineering** and creating **audio** and **video tools**.
 I build faithful emulations of vintage music synthesizers and drum machines,
 along with creative tools for working with sound, speech, and video.
+
+You can access and try some demos directly in your browser at [rommix0.github.io](https://rommix0.github.io/).
 
 💼 **Open to work** in audio DSP, reverse engineering, and emulation roles. The best way to reach me is by email at [abartman20@gmail.com](mailto:abartman20@gmail.com).
 Real roles are welcome: please include the company, the role, and why my work fits.
