@@ -1,6 +1,6 @@
 # Hi, I'm Anthony Bartman 👋
 
-Software developer focused on **reverse engineering** and creating **audio** and **video tools**.
+Software developer, and pro-AI advocate, focused on **reverse engineering** and creating **audio** and **video tools**.
 I build faithful emulations of vintage music synthesizers and drum machines,
 along with creative tools for working with sound, speech, and video.
 
