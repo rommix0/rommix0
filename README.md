@@ -81,7 +81,7 @@ A sample/loop editor that can edit WAV files, and save to an SFZ instrument from
 <td width="50%" valign="top">
 
 **[Glottis Singer/TTS](https://github.com/rommix0/glottis-tts)**<br>
-A fully functional formant speech synthesizer build in Rust.
+A fully functional formant speech synthesizer built in Rust.
 
 </td>
 <td width="50%" valign="top">
