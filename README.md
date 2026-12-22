@@ -86,18 +86,26 @@ A fully functional formant speech synthesizer built in Rust.
 </td>
 <td width="50%" valign="top">
 
-**[Def Box 55](https://github.com/rommix0/def-box-55)**<br>
-An analog-style drum machine inspired by the Boss DR-55 Dr. Rhythm, for Windows and Linux as a standalone app and a VST3 instrument.
+**[Glottis Boxer](https://github.com/rommix0/glottis-boxer)**<br>
+A digital beatboxer for your DAW. Every sound is synthesized, with no samples. VST3 and CLAP for Windows and Linux.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
+**[Def Box 55](https://github.com/rommix0/def-box-55)**<br>
+An analog-style drum machine inspired by the Boss DR-55 Dr. Rhythm, for Windows and Linux as a standalone app and a VST3 instrument.
+
+</td>
+<td width="50%" valign="top">
+
 **[Def Box 110](https://github.com/rommix0/def-box-110)**<br>
 An analog-style drum machine inspired by the Boss DR-110 Dr. Rhythm Graphic.
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **[Deeko](https://github.com/rommix0/deeko)**<br>
