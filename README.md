@@ -114,3 +114,72 @@ A faithful emulation of the highly sought after Eko ComputerRhythm drum machine 
 </td>
 </tr>
 </table>
+
+## 🗣️ Old Text-To-Speech Preservation Projects
+
+These synthesizers powered accessibility devices and telephone systems in the 1980s and 90s, and much of their source code has been lost to time.
+I recovered each one by de-compiling the original firmware ROMs into C that builds on modern systems.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[Speech Plus Prose 2000](https://github.com/rommix0/prose2000_reborn)**<br>
+Versions 1.1 and 3.4.1, decompiled to C and buildable as a shared library on Windows and Linux.
+The CallText 5010, a variant of the Prose, was Stephen Hawking's voice. Its firmware has yet to be found.
+
+</td>
+<td width="50%" valign="top">
+
+**[DECtalk DTC-01](https://github.com/rommix0/DECtalk-DTC-01-Reborn)**<br>
+DEC's 1984 DECtalk DTC-01, decompiled to C and built as a shared library for use by other programs.
+Also usable as a Windows voice through SAPI5.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[First Byte ProVoice](https://github.com/rommix0/First-Byte-ProVoice-Reborn)**<br>
+The ProVoice engine behind First Byte's Monologue and Smooth Talker.
+
+</td>
+<td width="50%" valign="top">
+
+**[Telia Promotor Infovox 230](https://github.com/rommix0/infovox-230-reborn)**<br>
+A decompilation of the Infovox 230 speech synthesizer.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[Centigram TruVoice](https://github.com/rommix0/TruVoice)**<br>
+A decompilation of Centigram's TruVoice synthesizer with a command-line program to drive it.
+TruVoice succeeded the Prose 2000 after Centigram acquired Speech Plus in the early 90s.
+
+</td>
+<td width="50%" valign="top">
+
+**[Dolphin Apollo II](https://github.com/rommix0/Dolphin-Apollo-II-Reborn)**<br>
+A decompilation of the Dolphin Apollo II hardware speech synthesizer,
+the predecessor to Dolphin's software-based Orpheus synthesizer.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[MITalk-79](https://github.com/rommix0/mitalk_reborn)**<br>
+A faithful reconstruction of the MITalk text to speech system by Dennis Klatt.
+This system lays the foundation for what would become the later DECTalk DTC-01.
+
+</td>
+<td width="50%" valign="top">
+
+**[Witten79](https://github.com/rommix0/witten1979_tts)**<br>
+Reconstruction of Ian Witten's 1979 PAT synthesizer code cited from his research paper.
+
+</td>
+</tr>
+</table>
