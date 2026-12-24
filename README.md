@@ -118,7 +118,7 @@ A faithful emulation of the highly sought after Eko ComputerRhythm drum machine 
 ## 🗣️ Old Text-To-Speech Preservation Projects
 
 These synthesizers powered accessibility devices and telephone systems in the 1980s and 90s, and much of their source code has been lost to time.
-I recovered each one by de-compiling the original firmware ROMs into C that builds on modern systems.
+I recovered most of them by de-compiling the original firmware ROMs into C that builds on modern systems. MITalk-79 and Witten79 are reconstructions instead.
 
 <table>
 <tr>
