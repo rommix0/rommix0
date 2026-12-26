@@ -31,6 +31,7 @@
 **Synths and drum machines**
 
 - [Ensoniq KS-32 Reborn](https://github.com/rommix0/ensoniq-ks32-reborn), the music keyboard
+- [K2000 Reborn](https://github.com/rommix0/kurzweil-k2000-reborn), an emulator of the Kurzweil K2000 synthesizer that runs its original operating system
 - [Def Box 110](https://github.com/rommix0/def-box-110), inspired by the Boss DR-110
 - [Deeko](https://github.com/rommix0/deeko), the Eko ComputerRhythm from the early 1970s
 - [Glottis Boxer](https://github.com/rommix0/glottis-boxer), a beatboxer for your DAW
